@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "257998970638",
+    "project_id": "laredo-yellow-pages-3718f",
+    "storage_bucket": "laredo-yellow-pages-3718f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257998970638:android:3774b56e0ac24390fa015f",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCw_DffR-4BVbH08YZarOM_SwKiPLTEW_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257998970638:android:45a794084f056e14fa015f",
+        "android_client_info": {
+          "package_name": "com.ltxc.yellowpages"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCw_DffR-4BVbH08YZarOM_SwKiPLTEW_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
